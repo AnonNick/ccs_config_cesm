@@ -1,0 +1,7 @@
+string(APPEND CFLAGS " -mavx2 -mfma -mf16c -msse4.2 -xSSE4.2 -no-fma")
+string(APPEND FFLAGS " -mavx2 -mfma -mf16c -msse4.2 -xSSE4.2 -no-fma")
+set(MPICC "icc")
+set(MPI_PATH "$ENV{MPI_ROOT}")
+set(NETCDF_PATH "$ENV{NETCDF}")
+set(PNETCDF_PATH "/u/nrao3/build_aitken_waccm/pnetcdf/pnetcdf-1.12.2")
+set(ESMF_LIBDIR "/u/nrao3/build_aitken_waccm/esmf/lib/libO/Linux.intelgcc.64.mpt.default")
