@@ -1,0 +1,6 @@
+string(APPEND CFLAGS " -mavx2 -mf16c -msse4.2 -no-fma")
+string(APPEND FFLAGS " -mavx2 -mf16c -msse4.2 -no-fma")
+set(MPICC "icc")
+set(MPI_PATH "$ENV{MPI_ROOT}")
+set(NETCDF_PATH "$ENV{NETCDF}")
+set(PNETCDF_PATH "$ENV{NETCDF}")
